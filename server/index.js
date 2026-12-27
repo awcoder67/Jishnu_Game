@@ -143,4 +143,4 @@ setInterval(() => {
   }
 }, 100);
 
-httpServer.listen(PORT, "0.0.0.0", () => console.log(`Kingdom Clash server listening on http://localhost:${PORT}`));
+httpServer.listen(PORT, "0.0.0.0", () => console.log(`Jishnu's Kingdom server listening on http://localhost:${PORT}`));

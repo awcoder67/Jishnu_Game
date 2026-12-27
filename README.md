@@ -1,4 +1,4 @@
-# Kingdom Clash
+# Jishnu's Kingdom
 
 An original real-time fantasy lane battler built with Phaser 3, Node.js, and Socket.IO.
 

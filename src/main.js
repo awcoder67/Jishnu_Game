@@ -200,7 +200,7 @@ function finishMatch(state) {
 
 function openModal(title, content) {
   const root = $("#modal-root");
-  root.innerHTML = `<div class="modal-scrim"><section class="modal-card" role="dialog" aria-modal="true" aria-label="${title}"><button class="modal-close" aria-label="Close">×</button><p class="eyebrow">KINGDOM CLASH</p><h2>${title}</h2><div class="modal-content">${content}</div></section></div>`;
+  root.innerHTML = `<div class="modal-scrim"><section class="modal-card" role="dialog" aria-modal="true" aria-label="${title}"><button class="modal-close" aria-label="Close">×</button><p class="eyebrow">JISHNU'S KINGDOM</p><h2>${title}</h2><div class="modal-content">${content}</div></section></div>`;
   root.querySelector(".modal-scrim").addEventListener("click", event => {
     if (event.target.classList.contains("modal-scrim")) root.innerHTML = "";
   });
