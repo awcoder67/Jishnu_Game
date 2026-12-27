@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#111a2b" />
+    <meta name="description" content="Kingdom Clash — a real-time fantasy lane battler." />
+    <title>Kingdom Clash</title>
+  </head>
+  <body>
+    <div id="app">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="Kingdom Clash home"><span class="brand-mark">K</span><span>KINGDOM <b>CLASH</b></span></a>
+        <div class="player-chip"><span class="avatar">♜</span><span><strong id="player-name">Wayfarer</strong><small id="player-level">Level 1 · 0 trophies</small></span><span class="gold">◆ <b id="gold-count">250</b></span></div>
+      </header>
+
+      <main>
+        <section id="home-screen" class="home-screen">
+          <div class="hero-copy">
+            <p class="eyebrow">THE REALM IS YOURS TO COMMAND</p>
+            <h1>Outthink.<br /><span>Outlast.</span> Rule.</h1>
+            <p class="hero-description">Build your battle line, master the bridges, and lead your kingdom to glory.</p>
+            <div class="hero-actions">
+              <button class="primary-button" id="training-button"><span>⚔</span> PLAY VS COMPUTER</button>
+              <button class="secondary-button" id="multiplayer-button"><span>◎</span> FIND A RIVAL</button>
+            </div>
+            <div class="feature-row"><span>✦ Tactical real-time battles</span><span>✦ Original fantasy troops</span></div>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="hero-shield">♜</div><div class="hero-spark spark-one">✦</div><div class="hero-spark spark-two">✧</div>
+            <div class="hero-caption"><span>✦</span> THE CROWNFALL ARENA <span>✦</span></div>
+          </div>
+          <nav class="home-nav" aria-label="Main menu">
+            <button class="nav-button active" data-panel="battle"><span>⚔</span> Battle</button>
+            <button class="nav-button" data-panel="cards"><span>▤</span> Cards</button>
+            <button class="nav-button" data-panel="shop"><span>◆</span> Shop</button>
+            <button class="nav-button" data-panel="settings"><span>⚙</span> Settings</button>
+          </nav>
+          <div class="deck-preview">
+            <div class="section-heading"><span><small>YOUR BATTLE DECK</small><strong>Ready for battle</strong></span><button class="text-button" id="open-cards">View collection →</button></div>
+            <div class="preview-cards" id="preview-cards"></div>
+          </div>
+        </section>
+
+        <section id="battle-screen" class="battle-screen hidden">
+          <div class="battle-topline">
+            <button id="leave-battle" class="back-button" aria-label="Leave battle">←</button>
+            <div class="match-label"><small id="match-mode">TRAINING BATTLE</small><strong id="opponent-label">Searching for rival…</strong></div>
+            <div id="match-timer" class="match-timer">03:00</div>
+          </div>
+          <div class="battle-layout">
+            <div class="arena-frame">
+              <div id="arena" class="arena"></div>
+              <div class="arena-vignette"></div>
+              <div class="tower-status enemy-status"><span>RED CITADEL</span><b id="enemy-tower-count">3 towers</b></div>
+              <div class="tower-status ally-status"><span>BLUE KEEP</span><b id="ally-tower-count">3 towers</b></div>
+              <div id="battle-banner" class="battle-banner hidden"></div>
+            </div>
+            <aside class="battle-sidebar">
+              <div class="side-label"><i class="live-dot"></i> LIVE BATTLE <span id="connection-label">CONNECTING</span></div>
+              <div class="battle-tip"><span>✦</span><span><b>Hold the bridges</b><small>Deploy troops to guard your territory.</small></span></div>
+              <div class="side-objective"><small>YOUR OBJECTIVE</small><strong>Claim the crown</strong><span>Destroy the enemy King Tower to win.</span></div>
+              <div class="side-emblem">♜</div>
+            </aside>
+          </div>
+          <div class="battle-controls">
+            <div class="elixir-panel"><div class="elixir-heading"><span>✦ ELIXIR</span><strong id="elixir-value">5.0 <small>/ 10</small></strong></div><div class="elixir-track"><div id="elixir-fill" class="elixir-fill"></div><div class="elixir-glow"></div></div><div id="elixir-ticks" class="elixir-ticks"></div></div>
+            <div class="hand-panel"><div class="hand-cards" id="hand-cards"></div><div class="next-card" id="next-card"></div></div>
+            <div class="deploy-hint" id="deploy-hint">Choose a card, then deploy on your side</div>
+          </div>
+        </section>
+      </main>
+      <div id="toast" class="toast" role="status"></div>
+      <div id="modal-root"></div>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
