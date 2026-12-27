@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "concurrently -k \"npm:server:dev\" \"npm:client:dev\"",
-    "server:dev": "node --watch-path=server server/index.js",
+    "server:dev": "node server/index.js",
     "client:dev": "vite --host 0.0.0.0",
     "start": "node server/index.js",
     "build": "vite build",
